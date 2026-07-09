@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comfort Mobility Rentals | Wheelchair &amp; Walker Hire in Harare</title>
+<meta name="description" content="Rent clean, reliable medical equipment in Harare. Wheelchairs, walkers, crutches, oxygen readers and commodes by the day, week or month.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#175E63;
+    --teal-dark:#0F454A;
+    --teal-mid:#2E7A80;
+    --aqua:#E7F3F2;
+    --amber:#E8A33D;
+    --ink:#22333B;
+    --grey:#44565F;
+    --white:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+  h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.15}
+  img{max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:var(--teal-dark);color:var(--white);box-shadow:0 2px 10px rgba(15,69,74,.35)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1080px;margin:0 auto}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Sora',sans-serif;font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+  .logo svg{flex:none}
+  .nav a.btn{font-size:.9rem;padding:10px 18px}
+
+  .btn{display:inline-block;font-family:'Sora',sans-serif;font-weight:700;text-decoration:none;border-radius:999px;padding:14px 26px;transition:transform .15s ease, box-shadow .15s ease}
+  .btn:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+  .btn-amber{background:var(--amber);color:var(--teal-dark)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.7);color:var(--white)}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.2)}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(170deg,var(--teal) 0%,var(--teal-dark) 100%);color:var(--white);padding:84px 0 96px}
+  .hero .wrap{position:relative;z-index:2;max-width:760px;text-align:center}
+  .eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 16px;font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:22px}
+  .hero h1{font-size:clamp(2rem,5.5vw,3.2rem);font-weight:800;margin-bottom:18px}
+  .hero h1 em{font-style:normal;color:var(--amber)}
+  .hero p{font-size:1.15rem;color:var(--aqua);max-width:560px;margin:0 auto 32px}
+  .hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .rings{position:absolute;inset:0;z-index:1;pointer-events:none}
+  .rings circle{fill:none;stroke:var(--teal-mid);opacity:.55}
+
+  /* Sections */
+  section{padding:72px 0}
+  .section-label{font-family:'Sora',sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:10px}
+  h2{font-size:clamp(1.5rem,3.5vw,2.1rem);color:var(--teal-dark);margin-bottom:14px}
+  .lede{color:var(--grey);max-width:620px;margin-bottom:40px}
+
+  /* Equipment cards */
+  #equipment{background:var(--aqua)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .card{background:var(--white);border-radius:18px;padding:26px 24px;box-shadow:0 3px 14px rgba(15,69,74,.08);display:flex;flex-direction:column;gap:14px}
+  .card .icon{width:52px;height:52px;border-radius:14px;background:var(--aqua);display:grid;place-items:center;color:var(--teal)}
+  .card h3{font-size:1.15rem;color:var(--teal-dark)}
+  .rates{list-style:none;font-size:.98rem;color:var(--grey)}
+  .rates li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed #d4e4e3}
+  .rates li:last-child{border-bottom:none}
+  .rates strong{color:var(--ink);font-weight:700}
+  .deposit{margin-top:auto;align-self:flex-start;background:var(--amber);color:var(--teal-dark);font-family:'Sora',sans-serif;font-weight:700;font-size:.85rem;border-radius:999px;padding:6px 14px}
+  .price-note{margin-top:26px;font-size:.92rem;color:var(--grey)}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;counter-reset:step}
+  .step{background:var(--white);border:2px solid var(--aqua);border-radius:18px;padding:24px}
+  .step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--teal);color:var(--white);font-family:'Sora',sans-serif;font-weight:800;margin-bottom:14px}
+  .step h3{font-size:1.02rem;color:var(--teal-dark);margin-bottom:6px}
+  .step p{font-size:.95rem;color:var(--grey)}
+
+  /* Why us */
+  #why{background:var(--teal);color:var(--white)}
+  #why h2{color:var(--white)}
+  #why .lede{color:var(--aqua)}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .why-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:26px}
+  .why-card h3{color:var(--amber);font-size:1.05rem;margin-bottom:8px}
+  .why-card p{color:var(--aqua);font-size:.97rem}
+
+  /* Policy */
+  .policy-list{list-style:none;display:grid;gap:12px;max-width:720px}
+  .policy-list li{display:flex;gap:12px;align-items:flex-start;background:var(--aqua);border-radius:14px;padding:16px 18px;font-size:.98rem}
+  .policy-list li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--amber);margin-top:7px}
+
+  /* Contact */
+  #contact{background:var(--teal-dark);color:var(--white);text-align:center}
+  #contact h2{color:var(--white)}
+  #contact p{color:var(--aqua);max-width:520px;margin:0 auto 30px}
+  .contact-line{margin-top:26px;font-size:1rem;color:var(--aqua)}
+  .contact-line a{color:var(--amber);font-weight:700;text-decoration:none}
+  .contact-line a:hover{text-decoration:underline}
+
+  footer{background:var(--teal-dark);color:rgba(255,255,255,.55);text-align:center;font-size:.85rem;padding:22px 20px;border-top:1px solid rgba(255,255,255,.12)}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .btn{transition:none}
+    .btn:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <div class="logo">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+        <circle cx="15" cy="15" r="12" fill="none" stroke="#E8A33D" stroke-width="3.2"/>
+        <circle cx="15" cy="15" r="5" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      </svg>
+      COMFORT MOBILITY RENTALS
+    </div>
+    <a class="btn btn-amber" href="#contact">Book now</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <svg class="rings" width="100%" height="100%" preserveAspectRatio="xMaxYMin slice" viewBox="0 0 1200 600" aria-hidden="true">
+      <circle cx="1130" cy="60" r="180" stroke-width="16"/>
+      <circle cx="980" cy="330" r="90" stroke-width="9"/>
+      <circle cx="1180" cy="480" r="120" stroke-width="11"/>
+      <circle cx="70" cy="560" r="140" stroke-width="12"/>
+    </svg>
+    <div class="wrap">
+      <span class="eyebrow">Medical equipment hire in Harare</span>
+      <h1>Need a wheelchair or walker <em>without the big price tag?</em></h1>
+      <p>Rent clean, reliable medical equipment by the day, week or month. Every item is sanitized, inspected and ready when you need it.</p>
+      <div class="cta">
+        <a class="btn btn-amber" href="#equipment">See prices</a>
+        <a class="btn btn-ghost" href="mailto:comfortmobilityrentals@outlook.com">Email us</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipment">
+    <div class="wrap">
+      <p class="section-label">What we rent</p>
+      <h2>Equipment and prices</h2>
+      <p class="lede">All prices are in US Dollars. Weekly and monthly rates save you money on longer rentals.</p>
+      <div class="cards">
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <circle cx="12" cy="21" r="6"/><circle cx="23" cy="24" r="2.5"/>
+              <path d="M12 21V9h7l2 8"/><path d="M12 9h-3"/>
+            </svg>
+          </div>
+          <h3>Wheelchair</h3>
+          <ul class="rates">
+            <li><span>Per day</span><strong>$10</strong></li>
+            <li><span>Per week</span><strong>$45</strong></li>
+            <li><span>Per month</span><strong>$100</strong></li>
+          </ul>
+          <span class="deposit">Deposit $100</span>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <path d="M8 27V7a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v20"/><path d="M8 14h14"/>
+            </svg>
+          </div>
+          <h3>Walker</h3>
+          <ul class="rates">
+            <li><span>Per day</span><strong>$8</strong></li>
+            <li><span>Per week</span><strong>$30</strong></li>
+            <li><span>Per month</span><strong>$70</strong></li>
+          </ul>
+          <span class="deposit">Deposit $50</span>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <path d="M10 3v6l3 18"/><path d="M20 3v6l-3 18"/><path d="M10 6h10"/>
+            </svg>
+          </div>
+          <h3>Crutches (pair)</h3>
+          <ul class="rates">
+            <li><span>Per day</span><strong>$5</strong></li>
+            <li><span>Per week</span><strong>$18</strong></li>
+            <li><span>Per month</span><strong>$40</strong></li>
+          </ul>
+          <span class="deposit">Deposit $25</span>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <rect x="5" y="9" width="20" height="12" rx="3"/><path d="M9 15h4l2-3 2 6 2-3h4"/>
+            </svg>
+          </div>
+          <h3>Oxygen reader</h3>
+          <ul class="rates">
+            <li><span>Per day</span><strong>$5</strong></li>
+            <li><span>Per week</span><strong>$18</strong></li>
+            <li><span>Per month</span><strong>$40</strong></li>
+          </ul>
+          <span class="deposit">Deposit $30</span>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <rect x="7" y="5" width="16" height="7" rx="2"/><path d="M9 12v10m12-10v10"/><path d="M9 17h12"/>
+            </svg>
+          </div>
+          <h3>Commode</h3>
+          <ul class="rates">
+            <li><span>Per day</span><strong>$8</strong></li>
+            <li><span>Per week</span><strong>$30</strong></li>
+            <li><span>Per month</span><strong>$65</strong></li>
+          </ul>
+          <span class="deposit">Deposit $60</span>
+        </article>
+
+      </div>
+      <p class="price-note">Deposits are fully refundable when equipment is returned clean and in good condition. Ask us about discounts for rentals of 3 months or longer.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <p class="section-label">Simple process</p>
+      <h2>How it works</h2>
+      <p class="lede">From first message to equipment in hand, renting takes four easy steps.</p>
+      <div class="steps">
+        <div class="step">
+          <h3>Choose your equipment</h3>
+          <p>Pick the item and rental period that fits your needs.</p>
+        </div>
+        <div class="step">
+          <h3>Pay deposit and first period</h3>
+          <p>Pay upfront by USD cash, EcoCash, Innbucks or bank transfer.</p>
+        </div>
+        <div class="step">
+          <h3>Sign and collect</h3>
+          <p>Sign a simple rental agreement and take your equipment home.</p>
+        </div>
+        <div class="step">
+          <h3>Return and get refunded</h3>
+          <p>Bring it back clean and receive your full deposit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <p class="section-label">Why choose us</p>
+      <h2>Care you can count on</h2>
+      <p class="lede">We make recovery and mobility easier for you and your loved ones.</p>
+      <div class="why-grid">
+        <div class="why-card">
+          <h3>Sanitized and inspected</h3>
+          <p>Every item is cleaned and checked before and after every rental. Your health and safety come first.</p>
+        </div>
+        <div class="why-card">
+          <h3>Flexible rates</h3>
+          <p>Daily, weekly and monthly options, so you only pay for the time you actually need.</p>
+        </div>
+        <div class="why-card">
+          <h3>Friendly service</h3>
+          <p>Quick responses and honest advice, whether you are recovering from surgery or caring for family.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="policy">
+    <div class="wrap">
+      <p class="section-label">Good to know</p>
+      <h2>Rental policy highlights</h2>
+      <p class="lede">The full policy is shared with every rental agreement. Here are the key points.</p>
+      <ul class="policy-list">
+        <li>A copy of your national ID and a working phone number are required.</li>
+        <li>Deposit plus the first rental period are paid upfront. Payments then renew in advance each week or month.</li>
+        <li>Your full deposit is refunded when equipment comes back clean, complete and working.</li>
+        <li>Late returns are charged at the daily rate. Damage repair costs are deducted from the deposit.</li>
+        <li>Please do not lend, sublet or repair the equipment yourself. Contact us instead and we will help.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <p class="section-label">Get in touch</p>
+      <h2>Book your equipment today</h2>
+      <p>Send us a message with the item you need and your rental dates. We reply quickly during business hours.</p>
+      <a class="btn btn-amber" href="mailto:comfortmobilityrentals@outlook.com?subject=Rental%20enquiry">Email comfortmobilityrentals@outlook.com</a>
+      <p class="contact-line">Serving Harare and surrounding areas &bull; <a href="mailto:comfortmobilityrentals@outlook.com">comfortmobilityrentals@outlook.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  &copy; 2026 Comfort Mobility Rentals &bull; Harare, Zimbabwe &bull; Mobility made simple.
+</footer>
+
+</body>
+</html>
